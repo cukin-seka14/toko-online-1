@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Toko Andi Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>🛒 Andi Store</h1>
+</header>
+
+<!-- PRODUK -->
+<section class="produk-container">
+
+  <div class="produk">
+    <img src="image/Ayam-Goreng-Mayonaise.jpg" alt="Ayam-Goreng-Mayonaise" class="gambar">
+    <h3>Ayam Goreng Mayonaise</h3>
+    <p>Harga: ¥1000</p>
+    <button onclick="tambahKeKeranjang('Sepatu Keren',1000)">
+      Tambah ke Keranjang
+    </button>
+  </div>
+
+   <div class="produk">
+    <img src="image/Gehu-Sambel.jpg" alt="Gehu-Sambel" class="gambar">
+    <h3>Gehu Sambel Bawang</h3>
+    <p>Harga: ¥700</p>
+    <button onclick="tambahKeKeranjang('Sepatu Keren',700)">
+      Tambah ke Keranjang
+    </button>
+  </div>
+
+   <div class="produk">
+    <img src="image/Roti-Isi-Daging.jpg" alt="Roti-Isi-Daging" class="gambar">
+    <h3>Roti Isi Daging</h3>
+    <p>Harga: ¥500</p>
+    <button onclick="tambahKeKeranjang('Sepatu Keren',500)">
+      Tambah ke Keranjang
+    </button>
+  </div>
+
+   <div class="produk">
+    <img src="image/Sosis-Saos-Barbeque.jpg" alt="Sosis-Saos-Barbeque" class="gambar">
+    <h3>Sosis Saus Barbeque</h3>
+    <p>Harga: ¥800</p>
+    <button onclick="tambahKeKeranjang('Sepatu Keren',800)">
+      Tambah ke Keranjang
+    </button>
+  </div>
+
+</section>
+
+<!-- KERANJANG -->
+<section class="keranjang">
+  <h2>Keranjang Belanja</h2>
+  <ul id="cart-list"></ul>
+  <h3>Total: ¥<span id="total">0</span></h3>
+</section>
+
+<!-- FORM CUSTOMER -->
+<section class="checkout">
+  <h2>Data Pembeli</h2>
+
+  <input type="text" id="nama" placeholder="Nama Lengkap">
+  <input type="text" id="alamat" placeholder="Alamat Lengkap">
+
+  <button onclick="checkout()">Checkout</button>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
